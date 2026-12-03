@@ -1,0 +1,6 @@
+brew "ripgrep"
+brew "glow"
+brew "lua-language-server"
+brew "ruff"
+brew "git-delta"
+cask "font-jetbrains-mono-nerd-font"

@@ -1,0 +1,4 @@
+NVIM v0.13.0-dev-1828+g7e1ae5115f
+Build type: RelWithDebInfo
+LuaJIT 2.1.1788460057
+Run "nvim -V1 -v" for more info
